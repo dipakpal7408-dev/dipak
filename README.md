@@ -121,9 +121,18 @@ A **chrome gyroscope** that literally moves through 3D space:
 
 ## 🚀 Getting Started
 
-### Option 1 — Just open it
+### Option 1 — Run locally
 
 ```bash
-git clone https://github.com/dipakpal7408-dev/portfolio.git
-cd portfolio
-# open index.html in your browser
+git clone https://github.com/dipakpal7408-dev/dipak.git
+cd dipak
+python3 -m http.server 4173
+# open http://localhost:4173
+```
+
+### Option 2 — npm
+
+```bash
+npm start
+# open http://localhost:4173
+```
